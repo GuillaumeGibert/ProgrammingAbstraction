@@ -19,7 +19,7 @@ By the end of the lab, you should be able to:
 
 - **Audience:** Engineering students with basic Python and C experience.
 - **Core lab:** Approximately 90 minutes.
-- **Optional debugging extensions:** Allow an additional 15â€“30 minutes for GDB in C and Assembly.
+- **Optional debugging extensions:** Allow an additional 15 to 30 minutes for GDB in C and Assembly.
 - **Recommended environment:** x86-64 Linux (Ubuntu or WSL2).
 
 ## Prerequisites
@@ -59,13 +59,11 @@ cat Makefile
 make -n
 ```
 
-If the `Makefile` defines a default target, build it with:
+The `Makefile` defines a default target, build it with:
 
 ```bash
 make
 ```
-
-> **Important:** Target names and source-file paths depend on the actual `Makefile`. This README does not assume targets such as `run`, `test`, or `clean` exist. Follow the commands defined in your repository.
 
 ## Lab activities
 
@@ -168,14 +166,6 @@ gdb ./addition
 ```
 
 Useful commands include `break _start`, `run`, `display/i $pc`, `si`, and `info registers rax rdi`.
-
-## Suggested submission
-
-1. Working Python, C, and Assembly programs.
-2. GCC Assembly listings generated with `-O0` and `-O2`.
-3. Short answers to the questions in the lab handout.
-4. A brief explanation of where complexity is hidden at each level.
-5. **Optional:** GDB observations or screenshots showing variable and register values.
 
 ## Troubleshooting
 
